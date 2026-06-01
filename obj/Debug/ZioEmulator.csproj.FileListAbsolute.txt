@@ -1,0 +1,8 @@
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZioEmulator\ZioEmulator\bin\Debug\ZioEmulator.dll
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZioEmulator\ZioEmulator\obj\Debug\ZioEmulator.csproj.CoreCompileInputs.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZioEmulator\ZioEmulator\obj\Debug\ZioEmulator.dll
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZioEmulator\ZioEmulator\obj\Debug\ZioEmulator.csprojAssemblyReference.cache
+G:\zioeren github\ZioEmulator\bin\Debug\ZioEmulator.dll
+G:\zioeren github\ZioEmulator\obj\Debug\ZioEmulator.csproj.AssemblyReference.cache
+G:\zioeren github\ZioEmulator\obj\Debug\ZioEmulator.csproj.CoreCompileInputs.cache
+G:\zioeren github\ZioEmulator\obj\Debug\ZioEmulator.dll

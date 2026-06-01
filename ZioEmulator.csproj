@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7F4C30E8-9BF9-45D3-A58F-AABBC393CAAD}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ZioEmulator</RootNamespace>
+    <AssemblyName>ZioEmulator</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>none</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>
+    </DefineConstants>
+    <ErrorReport>none</ErrorReport>
+    <WarningLevel>0</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Core.cs" />
+    <Compile Include="Instructions\Instruction.cs" />
+    <Compile Include="OpCodes\Handlers\Add.cs" />
+    <Compile Include="OpCodes\Handlers\And.cs" />
+    <Compile Include="OpCodes\Handlers\Clt.cs" />
+    <Compile Include="OpCodes\Handlers\Div.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_0.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_1.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_2.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_3.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_4.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_5.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_6.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_7.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_8.cs" />
+    <Compile Include="OpCodes\Handlers\Ldc_I4_M1.cs" />
+    <Compile Include="OpCodes\Handlers\Ldlen.cs" />
+    <Compile Include="OpCodes\Handlers\Ldnull.cs" />
+    <Compile Include="OpCodes\Handlers\Ldstr.cs" />
+    <Compile Include="OpCodes\Handlers\Mul.cs" />
+    <Compile Include="OpCodes\Handlers\Nop.cs" />
+    <Compile Include="OpCodes\Handlers\Not.cs" />
+    <Compile Include="OpCodes\Handlers\Or.cs" />
+    <Compile Include="OpCodes\Handlers\Pop.cs" />
+    <Compile Include="OpCodes\Handlers\Rem.cs" />
+    <Compile Include="OpCodes\Handlers\Ret.cs" />
+    <Compile Include="OpCodes\Handlers\Shl.cs" />
+    <Compile Include="OpCodes\Handlers\Shr.cs" />
+    <Compile Include="OpCodes\Handlers\Sub.cs" />
+    <Compile Include="OpCodes\Handlers\Xor.cs" />
+    <Compile Include="OpCodes\OpCodeHandler.cs" />
+    <Compile Include="OpCodes\OpCodes.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Properties\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
